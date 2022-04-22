@@ -5,7 +5,7 @@ Welcome to the ToDo-list-app wiki!
 This project provides a web app that allows users to create and store To-Do lists, with multiple tasks and allows them to save task descriptions as well.
 
 # Langauage and technologies
-The project utilizes Python3, Django and sqlite3. 
+The project utilizes Python3, Django, HTML5, CSS and sqlite3. 
 
 # Requirements
 The app must be able to:
